@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+</head>
+<body>
+    <h1>Formulário</h1>
+
+    <h3>Formulário com GET</h3>
+    <form method="GET" action="index.html">
+        <input type="text" name="q" value="twitter">
+        <input type="submit" value="Enviar">
+    </form>
+
+    <h3>Formulário com POST</h3>
+<form method="post" action="index.html">
+        <input type="text" name="q" value="">
+        <input type="submit" value="Enviar">
+    </form>
+
+    <h3>Formulário de login no Facebook</h3>
+    <form method="GET" action="index.html" enctype="multipart/form-data">
+
+        <input type="text" name="nome" id="nome" placeholder="Nome" required>
+
+        <input type="text" name="sobrenome" id="sobrenome" placeholder="Sobrenome"><br>
+
+        <input type="text" name="celular-ou-email" id="celular-ou-email" placeholder="Celular ou Email">
+
+        <input type="password" name="senha" id="senha" placeholder="Nova Senha">
+
+        <br>
+        <br>
+
+        <label>Data de Nascimento</label>
+        <br>
+        <select name="dia">
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+        </select>
+
+        <select name="mes">
+            <option value="jan">Jan</option>
+            <option value="fev">Fev</option>
+            <option value="mar">Mar</option>
+            <option value="abr">Abr</option>
+            <option value="mai">5Mai</option>
+        </select>
+
+        <select name="dano">
+            <option value="2025">2025</option>
+            <option value="2026">2026</option>
+            <option value="2027">2027</option>
+            <option value="2028">2028</option>
+            <option value="2029">2029</option>
+        </select>
+
+        <br>
+        <br>
+
+        <label>Genero</label><br>
+
+        <label for="feminino">Feminino</label>
+        <Input type="radio" name="genero" id="feminino" value="feminino">
+
+        <label for="masculino">Masculino</label>
+        <Input type="radio" name="genero" id="masculino" value="masculino">
+
+        <label for="personalizado">Personalizado</label>
+        <Input type="radio" name="genero" id="personalizado" value="persnalizado">
+            <br>
+            <br>
+
+            <input type="file">
+
+            <br>
+            <br>
+        
+            <input type="submit" value="Enviar">
+    </form>
+
+
+</body>
+</html>
